@@ -1,1 +1,1 @@
-Want to make a change? Open an [issue](https://github.com/Dog-Face-Development/Auto-Anouncements/issues/new/choose)!
+Want to make a change? Open an [issue](https://github.com/willtheorangeguy/Nginx-File-Directory/issues/new/choose)!
